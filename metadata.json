@@ -1,0 +1,6 @@
+{
+  "name": "Jawara F1 Fisika — Lab Maya Gerak & Gaya SMP",
+  "description": "Media pembelajaran interaktif berbasis STEM dan Lab Maya simulasi GLBB balap mobil Formula 1 dan Paris Dakar untuk IPA Fisika Kelas 7 SMP Negeri 10 Jember.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
